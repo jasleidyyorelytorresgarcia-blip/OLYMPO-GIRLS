@@ -1,0 +1,199 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Afrodita Divine",
+      "categoria": "Perfumes",
+      "coleccion": "Afrodita",
+      "descripcion": "Fragancia femenina con notas florales y dulces.",
+      "precio": 85000,
+      "stock": 16,
+      "imagen": "/assets/img/afrodita.jpg",
+      "destacado": true
+    },
+    {
+      "id": 2,
+      "nombre": "Hera Royal Cream",
+      "categoria": "Cuidado facial",
+      "coleccion": "Hera",
+      "descripcion": "Crema facial hidratante para el cuidado diario.",
+      "precio": 45000,
+      "stock": 11,
+      "imagen": "/assets/img/hera.jpg",
+      "destacado": true
+    },
+    {
+      "id": 3,
+      "nombre": "Artemisa Body Ritual",
+      "categoria": "Cuidado corporal",
+      "coleccion": "Artemisa",
+      "descripcion": "Crema corporal de textura suave y aroma delicado.",
+      "precio": 38000,
+      "stock": 24,
+      "imagen": "/assets/img/artemisa.jpg",
+      "destacado": true
+    },
+    {
+      "id": 4,
+      "nombre": "Atenea Golden Hair",
+      "categoria": "Cuidado capilar",
+      "coleccion": "Atenea",
+      "descripcion": "Tratamiento capilar para el ritual de belleza.",
+      "precio": 52000,
+      "stock": 18,
+      "imagen": "/assets/img/atenea.jpg",
+      "destacado": false
+    },
+    {
+      "id": 5,
+      "nombre": "Persefone Pearls",
+      "categoria": "Accesorios",
+      "coleccion": "Perséfone",
+      "descripcion": "Accesorio femenino inspirado en la elegancia griega.",
+      "precio": 28000,
+      "stock": 29,
+      "imagen": "/assets/img/persefone.jpg",
+      "destacado": true
+    },
+    {
+      "id": 6,
+      "nombre": "Hestia Beauty Kit",
+      "categoria": "Kits de belleza",
+      "coleccion": "Hestia",
+      "descripcion": "Kit de productos para el cuidado personal.",
+      "precio": 120000,
+      "stock": 0,
+      "imagen": "/assets/img/hestia.jpg",
+      "destacado": true
+    }
+  ],
+  "categorias": [
+    "Perfumes",
+    "Cuidado facial",
+    "Cuidado corporal",
+    "Cuidado capilar",
+    "Accesorios",
+    "Kits de belleza"
+  ],
+  "usuarios": [
+    {
+      "id": "2205d85f-e2b4-4133-b3ec-c663152d35d4",
+      "nombre": "Jasleidy yorely Torres Garcia",
+      "correo": "jasleidyyorelytorresgarcia@gmail.com",
+      "passwordHash": "$2b$12$Xkwywjak0eQRPBLUuIKLseANZ5jt/z1HH8yKcUvyggXJ0WexETF7S",
+      "rol": "cliente",
+      "fechaRegistro": "2026-11-30T23:27:00.587Z"
+    },
+    {
+      "id": "b0f3de85-6e09-4e1a-bd8d-f1327174cf51",
+      "nombre": "Administrador OLYMPO",
+      "correo": "admin@olympo.test",
+      "passwordHash": "$2b$12$UeGPuQ4BNKBAIeJPCnpA1Oufazg.IBokJ1.tFMmNx1s.VAGvwsWMu",
+      "rol": "admin",
+      "fechaRegistro": "2026-12-01T04:27:52.598Z"
+    },
+    {
+      "id": "fe0051ce-a0c7-42ab-b659-8916f8ce3d82",
+      "nombre": "Jasleidy yorely Torres Garcia",
+      "correo": "mgladysgarcia129@gmail.com",
+      "passwordHash": "$2b$12$PcQxVF8q9ChSfDVYOYqd/.BMk9PJOlU/CKoYGhKWnlkUsm2i7/.o2",
+      "rol": "cliente",
+      "fechaRegistro": "2026-12-01T04:35:57.115Z"
+    },
+    {
+      "id": "6f0e6a8c-0b32-415f-89fc-cee6fedfc6ac",
+      "nombre": "Jasleidy yorely Torres Garcia",
+      "correo": "administradora-olympo*girls@gmail.com",
+      "passwordHash": "$2b$12$ICtSdHRz/ygaOcOu2GxTrueMYSmNAPsCgwSpNBimMjIaeavlO.saC",
+      "rol": "cliente",
+      "fechaRegistro": "2026-12-01T04:45:08.030Z"
+    },
+    {
+      "id": "e2d9563d-5545-4685-8ac5-422c149b7087",
+      "nombre": "Administradora OLYMPO",
+      "correo": "admiolympogirls@gmail.com",
+      "passwordHash": "$2b$12$U6Bz23AYaz/uux7QB4Z99.MZGyV8U0WCr1UF3IPw29LpWrss9r8JC",
+      "rol": "admin",
+      "fechaRegistro": "2026-12-01T05:07:31.908Z"
+    },
+    {
+      "id": "e353323d-bd89-49d0-963f-c0e46e87be92",
+      "nombre": "Gladys Garcia",
+      "correo": "jasleidyyorelytorres@gmail.com",
+      "passwordHash": "$2b$12$d6QiQ7yPRgL.pENwpuWbeOgoJ5hnkvqaNuYebMH5ADQjKpEfH/iwG",
+      "rol": "cliente",
+      "fechaRegistro": "2026-12-01T06:15:48.810Z"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": "OLY-b9b2f45f-9e92-4cb8-9255-57e2eac508cd",
+      "solicitudId": "73e330dc-1c83-4916-a8d5-5a2515d9049d",
+      "fecha": "2026-12-01T01:35:13.305Z",
+      "cliente": {
+        "nombre": "Jasleidy yorely Torres Garcia",
+        "correo": "jasleidyyorelytorresgarcia@gmail.com",
+        "telefono": "3009436491",
+        "direccion": "vereda el carmen",
+        "ciudad": "bogota"
+      },
+      "productos": [
+        {
+          "id": 2,
+          "nombre": "Hera Royal Cream",
+          "precio": 45000,
+          "cantidad": 4,
+          "importe": 180000
+        },
+        {
+          "id": 1,
+          "nombre": "Afrodita Divine",
+          "precio": 85000,
+          "cantidad": 4,
+          "importe": 340000
+        },
+        {
+          "id": 6,
+          "nombre": "Hestia Beauty Kit",
+          "precio": 120000,
+          "cantidad": 10,
+          "importe": 1200000
+        },
+        {
+          "id": 5,
+          "nombre": "Persefone Pearls",
+          "precio": 28000,
+          "cantidad": 1,
+          "importe": 28000
+        },
+        {
+          "id": 3,
+          "nombre": "Artemisa Body Ritual",
+          "precio": 38000,
+          "cantidad": 1,
+          "importe": 38000
+        }
+      ],
+      "metodoPago": "Contraentrega simulada",
+      "cupon": "DIOSA10",
+      "subtotal": 1786000,
+      "descuento": 178600,
+      "envio": 0,
+      "total": 1607400,
+      "estado": "Confirmado",
+      "pago": "Simulado"
+    }
+  ],
+  "cupones": [
+    {
+      "codigo": "DIOSA10",
+      "descuento": 10,
+      "activo": true
+    },
+    {
+      "codigo": "OLYMPO20",
+      "descuento": 20,
+      "activo": true
+    }
+  ]
+}
